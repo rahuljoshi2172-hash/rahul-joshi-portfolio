@@ -45,7 +45,7 @@ export default function Portfolio(){
           <p className="text-xs text-white/55 mt-2">{content.descriptor}</p>
           <p className="hero-lead mt-6">{content.headline} {content.intro}</p>
           <div className="flex flex-wrap gap-3 mt-8"><a href="#projects" className="btn btn-primary">Explore my work <ArrowUpRight size={15}/></a><a href="#contact" className="btn border border-white/20 text-white">Let's connect</a><CVButton outline/></div>
-          <div className="hero-meta"><span>⌖ {content.location}</span><span>✦ 3 years experience</span></div>
+          <div className="hero-meta"><span>⌖ {content.location}</span><span>✦ 2.5 years experience</span></div>
         </div>
         <div className="portrait-wrap">
           <div className="portrait-glow"/>
@@ -63,7 +63,7 @@ export default function Portfolio(){
         <Reveal><div className="about-visual tilt"><div className="about-orb"/><Image src={content.portraitPath} alt="Rahul Joshi Perikala, Ad Operations Specialist" fill sizes="(max-width: 850px) 90vw, 440px" style={{objectFit:"cover"}}/></div></Reveal>
         <Reveal><div><SectionHead kicker="A LITTLE ABOUT ME" title={<>Strategy meets <span className="gradient-text">execution.</span></>}/>
           <p className="about-copy">{content.profile}</p>
-          <div className="grid grid-cols-3 gap-3 mt-7"><div className="mini-stat"><strong>3 yrs</strong><span>Experience</span></div><div className="mini-stat"><strong>3</strong><span>Ad platforms</span></div><div className="mini-stat"><strong>3</strong><span>Languages</span></div></div>
+          <div className="grid grid-cols-3 gap-3 mt-7"><div className="mini-stat"><strong>2.5 yrs</strong><span>Experience</span></div><div className="mini-stat"><strong>3</strong><span>Ad platforms</span></div><div className="mini-stat"><strong>3</strong><span>Languages</span></div></div>
           <div className="flex flex-wrap gap-2 mt-6">{content.languages.map(x=><span key={x} className="skill-pill">{x}</span>)}</div>
         </div></Reveal>
       </div>
