@@ -13,7 +13,7 @@ export const content = {
   linkedin: "https://www.linkedin.com/in/rahul-joshi-361450190",
   headline: "I turn ideas into digital growth.",
   intro: "I connect media strategy, technology and performance to make digital campaigns work harder.",
-  profile: "Results-driven Ad Operations Specialist with 2.5 years of hands-on experience setting up, managing and optimizing programmatic campaigns for global brands, including Live Nation, across The Trade Desk, DV360 and CM360. Named Employee of the Year 2026 at Ad Refresh Media. I also run freelance Meta Ads, Google Ads and SEO projects that help local businesses grow on digital media, and run my own digital marketing and video editing startup, RS Rise & Shine.",
+  profile: "Results-driven Ad Operations Specialist with 3 years of hands-on experience setting up, managing and optimizing programmatic campaigns for global brands, including Live Nation, across The Trade Desk, DV360 and CM360. Named Employee of the Year 2026 at Ad Refresh Media. I also run freelance Meta Ads, Google Ads and SEO projects that help local businesses grow on digital media, and run my own digital marketing and video editing startup, RS Rise & Shine.",
   languages: ["Telugu", "English", "Hindi"],
   experience: [
     {
@@ -59,7 +59,7 @@ export const content = {
     { number: "04", title: "Marketing Automation", type: "SAMPLE / CONCEPT CASE STUDY", tag: "Automation", description: "A concept workflow for streamlining recurring marketing tasks, from content planning and creative production to campaign hand-offs and performance tracking.", outcome: "Concept workflow — implementation details to be added", tools: ["Workflow design", "Content ops", "Reporting"], visual: "flow" }
   ],
   highlights: [
-    { value: "2.5", suffix: " yrs", label: "Ad operations experience" },
+    { value: "3", suffix: " yrs", label: "Ad operations experience" },
     { value: "01", suffix: "", label: "Global key client · Live Nation" },
     { value: "2026", suffix: "", label: "Employee of the Year · Ad Refresh Media" }
   ],

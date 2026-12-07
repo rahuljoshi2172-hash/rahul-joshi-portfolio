@@ -45,7 +45,7 @@ export default function Portfolio(){
           <p className="text-xs text-white/55 mt-2">{content.descriptor}</p>
           <p className="hero-lead mt-6">{content.headline} {content.intro}</p>
           <div className="flex flex-wrap gap-3 mt-8"><a href="#projects" className="btn btn-primary">Explore my work <ArrowUpRight size={15}/></a><a href="#contact" className="btn border border-white/20 text-white">Let's connect</a><CVButton outline/></div>
-          <div className="hero-meta"><span>⌖ {content.location}</span><span>✦ 2.5 years experience</span></div>
+          <div className="hero-meta"><span>⌖ {content.location}</span><span>✦ 3 years experience</span></div>
         </div>
         <div className="portrait-wrap">
           <div className="portrait-glow"/>
@@ -63,7 +63,7 @@ export default function Portfolio(){
         <Reveal><div className="about-visual tilt"><div className="about-orb"/><Image src={content.portraitPath} alt="Rahul Joshi Perikala, Ad Operations Specialist" fill sizes="(max-width: 850px) 90vw, 440px" style={{objectFit:"cover"}}/></div></Reveal>
         <Reveal><div><SectionHead kicker="A LITTLE ABOUT ME" title={<>Strategy meets <span className="gradient-text">execution.</span></>}/>
           <p className="about-copy">{content.profile}</p>
-          <div className="grid grid-cols-3 gap-3 mt-7"><div className="mini-stat"><strong>2.5 yrs</strong><span>Experience</span></div><div className="mini-stat"><strong>3</strong><span>Ad platforms</span></div><div className="mini-stat"><strong>3</strong><span>Languages</span></div></div>
+          <div className="grid grid-cols-3 gap-3 mt-7"><div className="mini-stat"><strong>3 yrs</strong><span>Experience</span></div><div className="mini-stat"><strong>3</strong><span>Ad platforms</span></div><div className="mini-stat"><strong>3</strong><span>Languages</span></div></div>
           <div className="flex flex-wrap gap-2 mt-6">{content.languages.map(x=><span key={x} className="skill-pill">{x}</span>)}</div>
         </div></Reveal>
       </div>
@@ -86,8 +86,17 @@ export default function Portfolio(){
 
     <section id="projects" className="section bg-[linear-gradient(180deg,transparent,rgba(247,202,201,.10),transparent)]">
       <div className="container"><Reveal><SectionHead kicker="SELECTED WORK & INITIATIVES" title={<>Projects with <span className="gradient-text">purpose.</span></>} copy="A selection of work themes and initiatives. Concept projects are clearly labelled; add verified campaign details as they become available."/></Reveal>
+        <Reveal className="campaign-flow-wrap">
+          <div className="campaign-flow-heading"><span className="section-kicker">HOW A CAMPAIGN COMES TOGETHER</span><p>A quick visual guide to the work behind each campaign.</p></div>
+          <ol className="campaign-flow" aria-label="Campaign workflow: plan, launch, optimize, report">
+            {[{step:"01",title:"Plan",note:"Audience · budget · goals",kind:"plan"},{step:"02",title:"Launch",note:"Build · traffic · QA",kind:"launch"},{step:"03",title:"Optimize",note:"Pacing · bids · creative",kind:"optimize"},{step:"04",title:"Report",note:"Results · insights · next steps",kind:"report"}].map((item,i)=><li key={item.step} className={`flow-step flow-${item.kind}`}>
+              <span className="flow-number">{item.step}</span><div className="flow-object" aria-hidden="true"><span/><span/><span/></div>
+              <h3>{item.title}</h3><p>{item.note}</p>{i<3&&<span className="flow-connector" aria-hidden="true">→</span>}
+            </li>)}
+          </ol>
+        </Reveal>
         <div className="project-grid">{content.projects.map((p,i)=><Reveal key={p.number}><article className="project-card glass tilt">
-          <div className="project-art"><div className="relative z-10 text-center">{p.visual==="bars"?<div className="flex items-end gap-3 h-24">{[35,58,80,100].map((h,j)=><div key={j} className="w-7 rounded-t-lg" style={{height:`${h}%`,background:["#FF6F61","#6B5B95","#92A8D1","#88B04B"][j],boxShadow:"0 0 24px rgba(255,255,255,.12)"}}/>)}</div>:p.visual==="target"?<div className="w-28 h-28 rounded-full border-[9px] border-coral/90 grid place-items-center shadow-glow"><div className="w-14 h-14 rounded-full border-[8px] border-blue grid place-items-center"><div className="w-5 h-5 rounded-full bg-green"/></div></div>:p.visual==="orbit"?<div className="w-24 h-24 rounded-full border border-pink/70 relative"><div className="absolute inset-3 rounded-full border border-purple rotate-45"/><div className="absolute w-5 h-5 rounded-full bg-coral top-0 left-1/2 shadow-glow"/><div className="absolute w-4 h-4 rounded-full bg-blue bottom-1 right-0"/></div>:<div className="flex gap-3 items-center">{[0,1,2].map(k=><div key={k} className="w-12 h-12 rounded-xl border border-white/30 bg-white/10 grid place-items-center text-white">{k+1}</div>)}</div>}</div></div>
+          <div className={`project-art project-art-${p.visual}`} aria-hidden="true"><div className="project-art-object">{p.visual==="bars"?<div className="project-bars">{[35,58,80,100].map((h,j)=><span key={j} style={{height:`${h}%`}}/>)}</div>:p.visual==="target"?<div className="project-target"><span><i/></span></div>:p.visual==="orbit"?<div className="project-orbit"><i/><i/><b/><b/></div>:<div className="project-flow">{[1,2,3].map(k=><span key={k}>{k}</span>)}</div>}</div></div>
           <div className="project-body"><span className="project-type">{p.type}</span><h3>{p.title}</h3><p>{p.description}</p><p className="!text-xs !font-bold !text-green mt-3">{p.outcome}</p><div className="project-tools">{p.tools.map(t=><span key={t}>{t}</span>)}</div></div>
         </article></Reveal>)}</div>
       </div>
